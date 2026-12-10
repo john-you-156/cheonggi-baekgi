@@ -1,0 +1,17 @@
+{
+  "name": "청기백기 챌린지",
+  "short_name": "청기백기",
+  "description": "카메라로 몸 동작을 인식하는 청기백기 올려·내려 대결 게임",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#5ec4ff",
+  "theme_color": "#5ec4ff",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
